@@ -2,7 +2,7 @@
 
 TelegTool 是一款 Windows 桌面版 Telegram 会话管理器。你可以找出长期没有新消息的群组和频道，批量归档或静音，再对比两次扫描，核对哪些会话发生了变化。
 
-**[下载 Windows x64 版](https://github.com/xiaoyinge/TelegTool/releases/latest)** · [查看所有版本](https://github.com/xiaoyinge/TelegTool/releases) · [从源码运行](#从源码运行)
+**[下载 Windows x64 版](https://github.com/xiaoyinge/TelegTool/releases/latest)** · [查看所有版本](https://github.com/xiaoyinge/TelegTool/releases) · [从源码运行](#从源码运行) · [MIT 许可证](LICENSE)
 
 在发布页的 **Assets** 中选择 `TelegTool.exe`，下载后双击即可运行，无需安装 Python。首次打开时，点击 **查看示例** 即可试用，无需登录 Telegram。
 
@@ -89,6 +89,10 @@ py -3.13 -m venv .venv
 
 自动化测试使用模拟数据，不会登录真实 Telegram 账号。真实登录、网络连接和服务端批量操作需要在实际使用环境中验证。
 
-## 项目说明
+## 许可证
 
-TelegTool 是使用 Telegram API 的第三方客户端，与 Telegram 官方无隶属关系。界面图标来自 [Lucide](https://lucide.dev/)，许可声明见 [assets/icons/LICENSE](assets/icons/LICENSE)。
+TelegTool 的原创代码和文档采用 [MIT 许可证](LICENSE)。你可以使用、修改、分发和商用。分发软件副本或其重要部分时，请保留版权声明和许可声明。
+
+第三方依赖和资源各自遵循原有许可证。界面图标来自 [Lucide](https://lucide.dev/)，许可声明见 [assets/icons/LICENSE](assets/icons/LICENSE)。
+
+TelegTool 是使用 Telegram API 的第三方客户端，与 Telegram 官方无隶属关系。
