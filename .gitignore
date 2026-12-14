@@ -1,0 +1,15 @@
+.venv/
+.tmp/
+.codegraph/
+__pycache__/
+*.pyc
+*.bak-*
+*.session*
+*.sqlite*
+*.db*
+*.dpapi
+.env
+classification.json
+dist/
+build/
+.impeccable/review/
